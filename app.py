@@ -1,4 +1,4 @@
-print("Hello faryal")
+print("Hello world")
 from datetime import datetime
 import platform
 import socket
